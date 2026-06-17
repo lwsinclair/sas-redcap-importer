@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_redcap_api_param_builder",
+  "source_file": "sas_redcap_importer.sas",
+  "source_blob_sha": "b097b11ea011a0f6191e03c68cb72ac7fbf19033",
+  "source_commit": "9fa136525c5abf57a4dbe0489557af1e3b552ecb",
+  "tier": "real_data",
+  "notes": "Step 1 of sas_redcap_importer.sas: builds the REDCap API request body via %NRStr macro quoting + &mytoken substitution and DATA _null_ FILE/PUT, then reads it back. Token replaced with a sample value; output path made local."
+}

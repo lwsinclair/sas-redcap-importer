@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T19:58:29Z",
+  "_captured_run_id": "r_019ed72988877fa2a9046f33a9c48b6f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Fileref MY_OUT assigned to redcap_export.csv.",
+    "NOTE: Wrote export.redcap (5 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

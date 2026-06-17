@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_redcap_csv_import_export",
+  "source_file": "sas_redcap_importer.sas",
+  "source_blob_sha": "b097b11ea011a0f6191e03c68cb72ac7fbf19033",
+  "source_commit": "9fa136525c5abf57a4dbe0489557af1e3b552ecb",
+  "tier": "real_data",
+  "notes": "Step 3 + final export of sas_redcap_importer.sas: reads a REDCap flat CSV with the upstream INFILE (DELIMITER=',' MISSOVER DSD LRECL=32767 FIRSTOBS=2), removeOldFile macro, informats/formats, then copies to the export libname. The '...' informat/format placeholders filled in for a representative export; sample CSV seeded inline so the bundle is self-contained."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T19:58:29Z",
+  "_captured_run_id": "r_019ed72986be72b29d2084db2235fba4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Fileref MY_IN assigned to api_parameter.txt.",
+    "NOTE: Read 1 rows from my_in.",
+    "NOTE: Wrote params (1 rows, 1 columns).",
+    "NOTE: PROC PRINT completed: 1 observations printed, 1 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

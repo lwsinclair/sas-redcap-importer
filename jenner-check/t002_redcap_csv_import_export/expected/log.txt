@@ -1,0 +1,33 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Fileref MY_OUT assigned to redcap_export.csv.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref my_out (/tmp/work/redcap_export.csv)
+NOTE: DATA _null_ completed. Output written to fileref my_out (/tmp/work/redcap_export.csv)
+NOTE: DATA REDCAP
+
+NOTE: Reading from fileref my_out (redcap_export.csv)
+
+NOTE: Read 5 rows from my_out.
+NOTE: Wrote REDCAP (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library EXPORT assigned path=datasets.
+NOTE: DATA export.redcap
+
+
+NOTE: Read 5 rows from redcap.
+NOTE: Wrote export.redcap (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=export.redcap
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_demographics_complete.spec.json
+NOTE: PROC FREQ statement used.

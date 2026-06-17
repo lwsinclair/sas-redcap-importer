@@ -1,0 +1,17 @@
+
+record_id     redcap_event_name  age  sex  visit_date  demographics_complete
+---------  --------------------  ---  ---  ----------  ---------------------
+        1  baseline_arm_1         34    1  2020-01-15                      2
+        2  baseline_arm_1         52    2  2020-01-18                      2
+        3  baseline_arm_1         28    2  2020-02-03                      1
+        4  followup_arm_1         34    1  2020-07-15                      2
+        5  followup_arm_1         52    2  2020-07-20                      0
+
+                                                   The FREQ Procedure
+
+                                                   Cumulative    Cumulative
+demographics_complete    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------
+0                                1     20.00            1        20.00
+1                                1     20.00            2        40.00
+2                                3     60.00            5       100.00
